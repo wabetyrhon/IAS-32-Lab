@@ -1,121 +1,26 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CEC QuizHub</title>
-
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
-
-        body {
-            background: #f4f7fb;
-            color: #222;
-        }
-
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 8%;
-            background: white;
-        }
-
-        .logo {
-            color: #2457a7;
-            font-size: 24px;
-            font-weight: bold;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: #333;
-            margin-left: 20px;
-        }
-
-        .hero {
-            min-height: 80vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 30px;
-        }
-
-        .hero h1 {
-            font-size: 42px;
-            color: #2457a7;
-            margin-bottom: 15px;
-        }
-
-        .hero p {
-            max-width: 550px;
-            line-height: 1.6;
-            color: #666;
-            margin-bottom: 25px;
-        }
-
-        .button {
-            display: inline-block;
-            padding: 12px 25px;
-            background: #2457a7;
-            color: white;
-            text-decoration: none;
-            border-radius: 6px;
-            margin: 5px;
-        }
-
-        .button.secondary {
-            background: white;
-            color: #2457a7;
-            border: 1px solid #2457a7;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            color: #777;
-        }
+        body { font-family: Arial, sans-serif; max-width: 420px; margin: 30px auto; padding: 0 15px; }
+        nav, h1, form { border: 1px solid #000; padding: 15px; margin-bottom: 15px; }
+        h1 { font-size: 22px; text-align: center; }
+        nav a { margin-right: 15px; }
+        input, button { box-sizing: border-box; width: 100%; padding: 8px; border: 1px solid #000; background: #fff; }
+        a { color: #000; }
     </style>
 </head>
-
 <body>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/login/">Login</a>
+        <a href="/register/">Sign Up</a>
+    </nav>
 
-    <header>
-        <div class="logo">CEC QuizHub</div>
-
-        <nav>
-            <a href="/">Home</a>
-            <a href="/login/">Login</a>
-            <a href="/register/">Sign Up</a>
-        </nav>
-    </header>
-
-    <section class="hero">
-        <h1>Welcome to CEC QuizHub</h1>
-
-        <p>
-            An online quiz and assessment platform for
-            Cebu Eastern College. Create quizzes, take assessments,
-            and track your academic progress in one place.
-        </p>
-
-        <div>
-            <a href="/login/" class="button">Get Started</a>
-            <a href="/register/" class="button secondary">Create Account</a>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 CEC QuizHub. All rights reserved.</p>
-    </footer>
-
+    <h1>Welcome to CEC QuizHub</h1>
+    <p>An online quiz and assessment platform for Cebu Eastern College.</p>
 </body>
 </html>
